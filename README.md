@@ -1,5 +1,7 @@
 # UML Class Diagram Generator — Excalidraw + PNG
 
+**Español** · [English](README.en.md)
+
 Analiza proyectos **Python y Java** y genera automáticamente un **diagrama UML de clases** a partir de su código fuente, sin necesidad de ejecutar el proyecto.
 
 Puedes obtener:
